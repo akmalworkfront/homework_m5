@@ -1,12 +1,10 @@
-import { SearchField } from "./components/SearchField"
+import { List } from "./components/List"
 
 function App() {
 
   return (
     <div className="container">
-
-      <SearchField/>
-     
+      <List />
     </div>
   )
 }
