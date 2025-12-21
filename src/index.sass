@@ -2,13 +2,21 @@
   margin: 0
   padding: 0
 
-.container
+.container  
+  min-height: 100vh
   max-width: 1440px
   margin: 0 auto
-  padding: 40px
-  gap: 30px
   display: flex
-  flex-direction: column
-  justify-content: center
   align-items: center
-  height: 100vh
+
+.user-list  
+  display: flex
+  align-items: center
+  flex-wrap: wrap
+  gap: 20px
+  padding: 40px 16px
+  width: 100%
+
+  .block
+    width: calc( 33.33% - 20px )
+    height: 150px

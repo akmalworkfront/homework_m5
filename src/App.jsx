@@ -1,12 +1,10 @@
-import { SearchField } from "./components/SearchField/SearchField"
-import { WeatherList } from "./components/WeatherList/WeatherList"
+import UsersList from "./components/UserList"
 
 function App() {
 
   return (
     <div className="container">
-      <WeatherList/>
-      <SearchField/>
+      <UsersList/>
     </div>
   )
 }
