@@ -1,10 +1,10 @@
-import { List } from "./components/List"
+import { Tasks } from "./components/Tasks/Tasks"
 
 function App() {
 
   return (
     <div className="container">
-      <List />
+      <Tasks/>
     </div>
   )
 }
