@@ -1,14 +1,67 @@
 {
-  "tasks": [
-    { "id": 1, "task": "Learn HTML", "completed": true },
-    { "id": 2, "task": "Learn CSS", "completed": false },
-    { "id": 3, "task": "Learn JS", "completed": true },
-    { "id": 4, "task": "Learn JSX", "completed": true },
-    { "id": 5, "task": "Learn React", "completed": true },
-    { "id": 6, "task": "Learn REDUX", "completed": false },
-    { "id": 7, "task": "Learn ZUSTAND", "completed": true },
-    { "id": 8, "task": "Learn React-Query", "completed": true },
-    { "id": 9, "task": "Learn Antd-Design", "completed": false },
-    { "id": 10, "task": "Learn NodeJs", "completed": false }
+  "products": [
+    {
+      "id": 1,
+      "title": "Ноутбук",
+      "images": [
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/6.png",
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/7.png"
+      ],
+      "active": true
+    },
+    {
+      "id": 2,
+      "title": "Наушники",
+      "images": [
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/1More_SonoFlowS_HS905S_Black.jpg",
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/1More_SonoFlowS_HS905S_Silver.jpg"
+      ],
+      "active": true
+    },
+    {
+      "id": 3,
+      "title": "Коврик",
+      "images": [
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/Black_mat_hsv8xo6.png",
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/Black_RGB_mat.png"
+      ],
+      "active": true
+    },
+    {
+      "id": 4,
+      "title": "Мышка",
+      "images": [
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/2.4G_Black_mouse.jpg",
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/2.4G_White_mouse_lLB69wc.jpg"
+      ],
+      "active": true
+    },
+    {
+      "id": 5,
+      "title": "Подставка",
+      "images": [
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/Laptop_cooling_stand.png",
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/Laptop_stand.png"
+      ],
+      "active": true
+    },
+    {
+      "id": 6,
+      "title": "Рюкзак",
+      "images": [
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/Black_Backpack_c0VU6YR.png",
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/Gray_Backpack.jpg"
+      ],
+      "active": true
+    },
+    {
+      "id": 7,
+      "title": "Очки",
+      "images": [
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/Xiaomi_glasses_blue_clLTsnE.jpg",
+        "https://cloud-media.geekstudio.kg/geeks-online/production/products/Xiaomi_glasses_gold.jpg"
+      ],
+      "active": false
+    }
   ]
 }
