@@ -18,7 +18,7 @@ export default function UsersList() {
     <div className="user-list">
 
       {
-        users?.map((el) => (el.active && <UserCard user={el} />))
+        users?.map((el) => (el.active && <UserCard key={el.name} user={el} />))
       }
 
     </div>
